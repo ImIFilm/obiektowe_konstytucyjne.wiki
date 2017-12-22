@@ -1,5 +1,5 @@
 # Wgranie pliku
-1. Najpierw wpisujemy ścieżkę do pliku; program wczytuje i przetwarza plik (realizuje tym samym [punkt nr 1 i 2](https://github.com/apohllo/obiektowe-lab/tree/master/lab8))
+1. Najpierw wpisujemy ścieżkę do pliku; program wczytuje i przetwarza plik (realizuje tym samym [punkt nr 12, 8, 9 i 10](https://github.com/apohllo/obiektowe-lab/tree/master/lab8))
 2. wybieramy opcję TRESC lub SPIS
 ## SPIS
 wyświetla spis treści (realizuje tym samym [punkt nr 6](https://github.com/apohllo/obiektowe-lab/tree/master/lab8))
